@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TP2 · Estadígrafos de dispersión · UPB</title>
-<meta name="description" content="Exposiciones del equipo de Probabilidad y Estadística I (UPB). Acceso con usuario y contraseña.">
+<title>Proyectos · Erlan Troche</title>
+<meta name="description" content="Portal privado de proyectos. Acceso con usuario y contraseña.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/logo-upb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,8 +69,8 @@ button,input,select{font:inherit}
 .chip.on .av{background:var(--c-dd);color:var(--y)}
 .chip small{font-size:11px;font-weight:700;opacity:.7;margin-left:-2px}
 #right{display:flex;align-items:center;gap:8px;flex:none}
-#proj{height:36px;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;padding:0 10px;max-width:220px}
-#proj option{color:var(--ink)}
+#ptitle{color:#fff;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:520px;animation:fade .4s both}
+#ptitle small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--y)}
 .tbtn{height:36px;border-radius:8px;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;padding:0 12px;cursor:pointer;font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px;transition:background .2s,border-color .2s}
 .tbtn:hover{background:rgba(255,255,255,.1)}
 .tbtn.y{background:var(--y);border-color:var(--y);color:var(--c-dd)}
@@ -91,6 +91,25 @@ button,input,select{font:inherit}
 @keyframes rot{to{transform:rotate(360deg)}}
 #totop{position:fixed;right:18px;bottom:18px;z-index:15;width:46px;height:46px;border-radius:50%;border:0;background:var(--y);color:var(--c-dd);font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 8px 22px rgba(11,26,64,.25);opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s}
 #totop.show{opacity:1;transform:none}
+
+/* inicio: mis proyectos */
+.home{width:min(100%,1180px);padding:20px 4px 40px}
+.hero{background:linear-gradient(135deg,var(--c) 0%,var(--c-d) 100%);color:#fff;border-radius:18px;padding:38px 40px;position:relative;overflow:hidden;animation:pop .7s var(--ease) both}
+.hero::after{content:"";position:absolute;width:340px;height:340px;right:-80px;top:-120px;border-radius:50%;border:2px solid rgba(242,183,5,.3)}
+.hero small{display:block;color:var(--y);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.hero h1{font-family:var(--serif);font-size:42px;line-height:1.1}
+.hero p{color:var(--c-20);margin-top:10px;font-size:17px;max-width:640px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;margin-top:26px}
+.pcard{position:relative;text-align:left;background:#fff;border:1px solid var(--line);border-top:5px solid var(--y);border-radius:14px;padding:24px;cursor:pointer;display:flex;flex-direction:column;gap:10px;min-height:200px;
+  box-shadow:0 8px 24px rgba(15,26,51,.07);transition:transform .3s var(--ease),box-shadow .3s;animation:pop .6s var(--ease) both;animation-delay:calc(var(--i,0) * 90ms + 150ms)}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(29,59,139,.18)}
+.pcard .ic{width:48px;height:48px;border-radius:12px;background:var(--c);color:var(--y);display:grid;place-items:center;font-size:22px;font-weight:800}
+.pcard h3{font-family:var(--serif);font-size:23px;color:var(--c-dd);line-height:1.2}
+.pcard p{color:var(--muted);font-size:15px;line-height:1.45;flex:1}
+.pcard .meta{display:flex;justify-content:space-between;align-items:center}
+.pcard .go{color:var(--c);font-weight:800;font-size:14px;transition:transform .25s}
+.pcard:hover .go{transform:translateX(5px)}
+.empty{margin-top:26px;padding:30px;border:2px dashed var(--c-20);border-radius:14px;text-align:center;color:var(--muted)}
 
 /* modo presentación */
 body.present{background:#000}
@@ -230,7 +249,6 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--c)}
   #people .chip span.nm{display:none}
   .chip{padding:6px}
   .who-me{display:none}
-  #proj{max-width:120px}
   .tbtn .lbl{display:none}
   #presentBtn{display:none}
   #logo img{height:24px}
@@ -254,8 +272,8 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--c)}
   <div class="ring"></div><div class="ring"></div>
   <form class="lcard" id="lform" autocomplete="on">
     <img src="img/logo-upb.png" alt="Universidad Privada Boliviana">
-    <h1>Exposiciones del equipo</h1>
-    <p class="sub">Probabilidad y Estadística I · Ingresa con tu usuario para ver las diapositivas.</p>
+    <h1>Portal de proyectos</h1>
+    <p class="sub">Ingresa con tu usuario para ver los proyectos que tienes asignados.</p>
     <label class="field"><span>Usuario</span><input id="luser" name="username" autocomplete="username" required></label>
     <label class="field"><span>Contraseña</span><input id="lpass" name="password" type="password" autocomplete="current-password" required></label>
     <button class="btn y" id="lbtn" type="submit">Ingresar</button>
@@ -268,7 +286,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--c)}
   <button id="logo" title="Ir a la primera diapositiva"><img src="img/logo-upb.png" alt="UPB"></button>
   <nav id="people" aria-label="Integrantes"></nav>
   <div id="right">
-    <select id="proj" class="hidden" aria-label="Proyecto"></select>
+    <button class="tbtn" id="homeBtn" title="Mis proyectos">▦ <span class="lbl">Proyectos</span></button>
     <button class="tbtn" id="presentBtn" title="Modo presentación (P)">▶ <span class="lbl">Presentar</span></button>
     <button class="tbtn y hidden" id="adminBtn" title="Administración">⚙ <span class="lbl">Administrar</span></button>
     <span class="who-me" id="whoMe"></span>
@@ -284,7 +302,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--c)}
 <script>
 "use strict";
 /* ================= CONFIGURACIÓN ================= */
-const REPO = "erlantroche/tp2-estadistica", BRANCH = "main", CFG_PATH = "data/acceso.json";
+const REPO = "erlantroche/Pagina-web-para-proyectos", BRANCH = "main", CFG_PATH = "data/acceso.json";
 
 /* ================= CRIPTOGRAFÍA (PBKDF2 + AES-GCM) ================= */
 const te = new TextEncoder(), td = new TextDecoder();
@@ -362,27 +380,42 @@ function enterApp() {
   ["top", "bar", "main"].forEach(id => $(id).classList.remove("hidden"));
   $("whoMe").innerHTML = `Hola, <b>${esc(u.name)}</b>`;
   $("adminBtn").classList.toggle("hidden", !S.master);
-  const ids = Object.keys(S.pkeys);
-  const sel = $("proj");
-  sel.innerHTML = ids.map(p => `<option value="${esc(p)}">${esc(S.cfg.projects[p].title)}</option>`).join("");
-  sel.classList.toggle("hidden", ids.length < 2);
-  const want = (location.hash.match(/^#p=([^&]+)/) || [])[1];
-  openProject(ids.includes(want) ? want : (ids.includes("tp2") ? "tp2" : ids[0]));
+  route();
 }
-$("proj").onchange = e => openProject(e.target.value);
+function route() {
+  if ($("main").classList.contains("hidden")) return;
+  const want = decodeURIComponent((location.hash.match(/^#p=([^&]+)/) || [])[1] || "");
+  if (want && S.pkeys[want]) openProject(want); else renderHome();
+}
+addEventListener("hashchange", route);
+$("homeBtn").onclick = () => { if (location.hash) location.hash = ""; else renderHome(); };
+const KIND = { deck: ["▤", "Diapositivas"], html: ["</>", "Página web"], pdf: ["PDF", "Documento PDF"] };
+function renderHome() {
+  S.current = null; S.members = null; $("people").innerHTML = ""; $("presentBtn").classList.add("hidden"); document.title = "Proyectos · Erlan Troche";
+  const u = S.cfg.users[S.uid], ids = Object.keys(S.pkeys);
+  $("main").innerHTML = `<div class="home">
+    <div class="hero"><small>Portal de proyectos</small><h1>Hola, ${esc(u.name)}</h1>
+      <p>${ids.length ? `Tienes acceso a ${ids.length === 1 ? "1 proyecto" : ids.length + " proyectos"}. Elige uno para abrirlo.` : "Todavía no tienes proyectos asignados."}</p></div>
+    ${ids.length ? `<div class="hgrid">${ids.map((pid, k) => { const p = S.cfg.projects[pid], kd = KIND[p.kind] || ["•", p.kind];
+      return `<button class="pcard" style="--i:${k}" data-p="${esc(pid)}"><span class="ic">${esc(kd[0])}</span><h3>${esc(p.title)}</h3><p>${esc(p.desc || "")}</p><span class="meta"><span class="badge u">${esc(kd[1])}</span><span class="go">Abrir →</span></span></button>`; }).join("")}</div>`
+    : `<div class="empty">Pide al administrador que te asigne un proyecto.</div>`}
+  </div>`;
+  $("main").querySelectorAll(".pcard").forEach(c => c.onclick = () => { location.hash = "#p=" + encodeURIComponent(c.dataset.p); });
+  window.scrollTo({ top: 0 }); onScroll();
+}
 
 async function openProject(pid) {
   const main = $("main"), people = $("people");
   people.innerHTML = ""; S.current = pid;
-  if (!pid) { main.innerHTML = `<div class="loading">Todavía no tienes proyectos asignados.</div>`; return; }
-  $("proj").value = pid;
+  if (!pid) return renderHome();
+  document.title = S.cfg.projects[pid].title + " · Proyectos";
   main.innerHTML = `<div class="loading"><div class="spin"></div>Descifrando diapositivas…</div>`;
   try {
     const p = S.cfg.projects[pid];
     const r = await fetch(p.file + "?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error("archivo");
     const data = JSON.parse(td.decode(await unseal(S.pkeys[pid], await r.text())));
-    history.replaceState(null, "", "#p=" + pid);
+    if (S.current !== pid) return;
     if (data.kind === "deck") renderDeck(data.html);
     else if (data.kind === "html") { main.innerHTML = ""; const f = document.createElement("iframe"); f.className = "doc"; f.setAttribute("sandbox", "allow-scripts allow-popups"); f.srcdoc = data.html; main.appendChild(f); peopleFor([]); }
     else if (data.kind === "pdf") { const url = URL.createObjectURL(new Blob([b64d(data.data)], { type: "application/pdf" })); main.innerHTML = `<iframe class="doc" src="${url}" title="${esc(p.title)}"></iframe>`; peopleFor([]); }
@@ -425,6 +458,8 @@ function renderDeck(html) {
 }
 function peopleFor(members) {
   const nav = $("people");
+  $("presentBtn").classList.toggle("hidden", !members.length);
+  if (!members.length && S.current) { nav.innerHTML = `<span id="ptitle"><small>Proyecto</small>${esc(S.cfg.projects[S.current].title)}</span>`; S.members = []; onScroll(); return; }
   nav.innerHTML = members.map(m => `<button class="chip" data-target="${m.id}" title="Ir a las diapositivas de ${esc(m.name)}"><span class="av">${esc(m.num || m.name[0])}</span><span class="nm">${esc(m.name)}</span></button>`).join("");
   nav.querySelectorAll(".chip").forEach(c => c.onclick = () => $(c.dataset.target).scrollIntoView({ behavior: "smooth", block: "start" }));
   S.members = members; onScroll();
@@ -475,8 +510,8 @@ function onScroll() {
   document.querySelectorAll("#people .chip").forEach(c => c.classList.toggle("on", c.dataset.target === on));
 }
 addEventListener("scroll", onScroll, { passive: true });
-$("logo").onclick = () => { const f = document.querySelector(".page"); f ? f.scrollIntoView({ behavior: "smooth", block: "start" }) : scrollTo({ top: 0, behavior: "smooth" }); };
-$("totop").onclick = $("logo").onclick;
+$("logo").onclick = () => { const f = document.querySelector(".page"); if (!S.current || !f) { if (location.hash) location.hash = ""; else renderHome(); return; } f ? f.scrollIntoView({ behavior: "smooth", block: "start" }) : scrollTo({ top: 0, behavior: "smooth" }); };
+$("totop").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
 
 /* ---- teclado y modo presentación ---- */
 function pageIndex() { const pages = [...document.querySelectorAll(".page")]; let cur = 0; pages.forEach((p, k) => { if (p.getBoundingClientRect().top < innerHeight * .4) cur = k; }); return [pages, cur]; }
@@ -541,13 +576,14 @@ function drawAdmin(msg) {
       <table class="atable"><thead><tr><th>Título</th><th>Tipo</th><th>Quién lo ve</th><th></th></tr></thead><tbody>
       ${projs.map(([pid, p]) => `<tr data-p="${esc(pid)}"><td><b>${esc(p.title)}</b><br><small style="color:var(--muted)">${esc(pid)}</small></td><td>${esc({ deck: "Diapositivas", html: "Página HTML", pdf: "PDF" }[p.kind] || p.kind)}</td>
         <td>${users.filter(([, u]) => u.grants[pid]).map(([, u]) => esc(u.name)).join(", ") || "—"}</td>
-        <td><div class="row" style="flex-wrap:nowrap"><button class="btn o sm" data-act="ren">Renombrar</button>${pid === "tp2" ? "" : `<button class="btn danger sm" data-act="pdel">Eliminar</button>`}</div></td></tr>`).join("")}
+        <td><div class="row" style="flex-wrap:nowrap"><button class="btn o sm" data-act="ren">Editar</button><button class="btn danger sm" data-act="pdel">Eliminar</button></div></td></tr>`).join("")}
       </tbody></table>
     </div>
     <div class="box"><h3>Subir un proyecto nuevo</h3>
       <p class="help">Acepta un PDF (por ejemplo, unas diapositivas exportadas desde PowerPoint) o una página HTML que tenga todo incluido. Se cifra antes de subirse: solo lo podrán abrir las personas que marques.</p>
       <div class="row">
         <label class="field"><span>Título</span><input id="npTitle" placeholder="Ej.: Proyecto de Cálculo II"></label>
+        <label class="field"><span>Descripción (opcional)</span><input id="npDesc" placeholder="Ej.: Exposición final del semestre"></label>
         <label class="field"><span>Archivo (.pdf o .html)</span><input id="npFile" type="file" accept=".pdf,.html,.htm,application/pdf,text/html" style="padding-top:8px"></label>
       </div>
       <div class="checks">${users.filter(([, u]) => u.role !== "admin").map(([id, u]) => `<label><input type="checkbox" class="npU" value="${esc(id)}"> ${esc(u.name)}</label>`).join("")}</div>
@@ -611,7 +647,7 @@ async function setPassword(uid, pw) {
 function wireProj() {
   document.querySelectorAll("tr[data-p]").forEach(tr => {
     const pid = tr.dataset.p, p = A.draft.projects[pid];
-    tr.querySelector('[data-act="ren"]').onclick = () => { const t = prompt("Nuevo título del proyecto:", p.title); if (t && t.trim()) { p.title = t.trim(); setDirty(); drawAdmin(["ok", "Título actualizado. Recuerda guardar."]); } };
+    tr.querySelector('[data-act="ren"]').onclick = () => { const t = prompt("Título del proyecto:", p.title); if (t === null) return; const d = prompt("Descripción (se muestra en la tarjeta del proyecto):", p.desc || ""); if (t.trim()) p.title = t.trim(); if (d !== null) p.desc = d.trim(); setDirty(); drawAdmin(["ok", "Proyecto actualizado. Recuerda guardar."]); };
     const del = tr.querySelector('[data-act="pdel"]'); if (del) del.onclick = () => {
       if (!confirm(`¿Eliminar el proyecto «${p.title}»? Se borrará su archivo del repositorio al guardar.`)) return;
       A.deletes.push(p.file); delete A.files[p.file]; delete A.draft.projects[pid];
@@ -628,7 +664,7 @@ function wireProj() {
     const key = rand(32), payload = isPdf ? { kind: "pdf", title, data: b64e(bytes) } : { kind: "html", title, html: td.decode(bytes) };
     const path = `data/p/${pid}-${b64e(rand(6)).replace(/[^a-z0-9]/gi, "").toLowerCase()}.enc`;
     A.files[path] = await seal(key, te.encode(JSON.stringify(payload)));
-    A.pkeys[pid] = key; A.draft.projects[pid] = { title, file: path, kind: payload.kind };
+    A.pkeys[pid] = key; A.draft.projects[pid] = { title, desc: $("npDesc").value.trim(), file: path, kind: payload.kind };
     const allow = new Set([...document.querySelectorAll(".npU:checked")].map(c => c.value));
     for (const [uid, u] of Object.entries(A.draft.users)) if (u.role === "admin" || allow.has(uid)) u.grants[pid] = await wrapFor(uid, pid);
     setDirty(); drawAdmin(["ok", `Proyecto «${title}» listo. Recuerda guardar.`]);
@@ -651,8 +687,7 @@ function wireSave() {
       A.files = {}; A.deletes = []; A.dirty = false;
       say("Guardado. GitHub Pages tarda 1–2 minutos en aplicar los cambios para todos.", "ok");
       document.querySelector(".afoot .dirty").textContent = "Sin cambios pendientes";
-      const sel = $("proj"), ids = Object.keys(S.pkeys);
-      sel.innerHTML = ids.map(p => `<option value="${esc(p)}">${esc(S.cfg.projects[p].title)}</option>`).join(""); sel.classList.toggle("hidden", ids.length < 2); sel.value = S.current;
+      if (!S.current) renderHome();
     } catch (x) { say("No se pudo guardar: " + x.message, "err"); }
     finally { btn.disabled = false; }
   };
