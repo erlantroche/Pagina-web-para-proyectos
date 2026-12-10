@@ -9,7 +9,8 @@
    "check": "utK8JSexUYElhGdCxYFV8Zzg+YeM+AZqAaUbIUDF",
    "escrow": "23hU4oppY+5XzdbU138GMsC4ra0VqoWuIJuWs9gYluniy0mp/YNlFyJK/NMLbFoWkUxplOATmRxmqgJr",
    "grants": {
-    "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw"
+    "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw",
+    "minorindataanalytics": "SaRKRi/rJXGG3shvvYoKNjlz3bZJeZqklt0SCbPBSTdOJOxSnv6dUjkbC2p8y78G8TExp/XiPxAgk2Iv"
    },
    "master": "DvIZEtM0Zbw0YBP+ZTIn6XfBlhlZAB0TAWJMbAqC5tq2WCKeoEu59nupaCS+VQ+L3l9f3F2aa2SX+oUW"
   },
@@ -49,6 +50,11 @@
    "title": "TP2 · Estadígrafos de dispersión",
    "file": "data/p/tp2.enc",
    "kind": "deck"
+  },
+  "minorindataanalytics": {
+   "title": "Minor in Data Analytics",
+   "file": "data/p/minorindataanalytics-ilyjbmlj.enc",
+   "kind": "html"
   }
  }
 }
