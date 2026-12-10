@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "iter": 250000,
+ "users": {
+  "erlan": {
+   "name": "Erlan",
+   "role": "admin",
+   "salt": "Ha+lyjnE4cO36z4bOfSD3A==",
+   "check": "utK8JSexUYElhGdCxYFV8Zzg+YeM+AZqAaUbIUDF",
+   "escrow": "23hU4oppY+5XzdbU138GMsC4ra0VqoWuIJuWs9gYluniy0mp/YNlFyJK/NMLbFoWkUxplOATmRxmqgJr",
+   "grants": {
+    "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw"
+   },
+   "master": "DvIZEtM0Zbw0YBP+ZTIn6XfBlhlZAB0TAWJMbAqC5tq2WCKeoEu59nupaCS+VQ+L3l9f3F2aa2SX+oUW"
+  },
+  "freddy": {
+   "name": "Freddy",
+   "role": "user",
+   "salt": "99TxKMx9kmwjmtXVlK17Ew==",
+   "check": "njablRaHD/99/T1r+qNGi+MbXm/jZhSnh0BNSF+D",
+   "escrow": "KsC6Y1krXyhGiQY8OH4bHZHNWKKjS8yZZNqkvuoghP2CM7F3B3O0Wnv603YyZplCw3DkMXIU+dxy8RHO",
+   "grants": {
+    "tp2": "r0ETFbP8ny3fQP6C+BjBzrkxt2PlMuEhlzTotmjGMpzvcAkUaZMuS5PrfGSXT+GjeaFQxQVAFncK7JUs"
+   }
+  },
+  "maya": {
+   "name": "Maya",
+   "role": "user",
+   "salt": "W7CGFBGM6gB/26R+TjKpSQ==",
+   "check": "yRXdwMpL9uOQRe1hw7yV3jTRtsX9jszplpaYgz57",
+   "escrow": "ZslRpEjku3MYD8rD61vbN56nXrX/fnomRYWzQmrq65FOLY6vDQzMdLsDrGJ/EBEtI5XfVdyIRlzS7uc1",
+   "grants": {
+    "tp2": "lnTRGum23UnHpNTSDDQRkRmxGQ5EY+HlMWlhrW0iQyosI8NNAxPpflWooOjLV37GJHMabKkLtzVVq+Rb"
+   }
+  },
+  "alejandro": {
+   "name": "Alejandro",
+   "role": "user",
+   "salt": "+qLMEacFfZY/RtyDfQjBJA==",
+   "check": "I3C2UhINK4e9tLVpB6jMUdlcADf4dCa/O8JUyUPj",
+   "escrow": "RV97yTVW5ViSHbohmO6oEZs/6ej0QszTbW9dV7y7P/XeXq6xzvlfJLx/zW/EZIhT4/UWYQRHmvAPlyC8",
+   "grants": {
+    "tp2": "OIuyTmOCUM3YtrvmDMomUvftijET7ANHst4HMEU7BNGKnVnVUzj/JyXwQ7TBoR9igvOxP8MCSW0V+NVo"
+   }
+  }
+ },
+ "projects": {
+  "tp2": {
+   "title": "TP2 · Estadígrafos de dispersión",
+   "file": "data/p/tp2.enc",
+   "kind": "deck"
+  }
+ }
+}
