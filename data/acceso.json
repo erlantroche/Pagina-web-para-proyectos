@@ -9,8 +9,7 @@
    "check": "utK8JSexUYElhGdCxYFV8Zzg+YeM+AZqAaUbIUDF",
    "escrow": "23hU4oppY+5XzdbU138GMsC4ra0VqoWuIJuWs9gYluniy0mp/YNlFyJK/NMLbFoWkUxplOATmRxmqgJr",
    "grants": {
-    "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw",
-    "minorindataanalytics": "HV7kFX6H7jzyI3rvS1XfHbi39awziTRFSWto2JQ0bUJYrNrS7n96D6cClkrGABNG1kpbtthdvpMnBfQa"
+    "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw"
    },
    "master": "DvIZEtM0Zbw0YBP+ZTIn6XfBlhlZAB0TAWJMbAqC5tq2WCKeoEu59nupaCS+VQ+L3l9f3F2aa2SX+oUW"
   },
@@ -51,11 +50,6 @@
    "file": "data/p/tp2.enc",
    "kind": "deck",
    "desc": "Probabilidad y Estadística I (UPB) · Exposición grupal sobre la dispersión del uso académico de la IA."
-  },
-  "minorindataanalytics": {
-   "title": "Minor in Data Analytics",
-   "file": "data/p/minorindataanalytics-igv5vllg.enc",
-   "kind": "html"
   }
  }
 }
