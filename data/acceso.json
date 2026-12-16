@@ -10,7 +10,8 @@
    "escrow": "23hU4oppY+5XzdbU138GMsC4ra0VqoWuIJuWs9gYluniy0mp/YNlFyJK/NMLbFoWkUxplOATmRxmqgJr",
    "grants": {
     "tp2": "DAlvT0q/fku8BAN+IDbeROluDxkDu4qdDuZAQfa/DkD2CUNo1ToDlsk3UUKyu8xpvWUKItnqeHYltXUw",
-    "minorindataanalytics": "L8Jb8ZzANs0+MmmYtVvnz/PQB7dBpjdke9f1uYxarHI5weRMsWYdkB5Qyu85cKMnG1bGXFUgNU5g2kzK"
+    "minorindataanalytics": "L8Jb8ZzANs0+MmmYtVvnz/PQB7dBpjdke9f1uYxarHI5weRMsWYdkB5Qyu85cKMnG1bGXFUgNU5g2kzK",
+    "trabajopractico3": "iv0QYrmv5zI5lEygWpSlbwualWR2uJXpVZHc/K5kn+1lg9gE8VrwwG2HpzJO//XyIohz5rAkaanPuio+"
    },
    "master": "DvIZEtM0Zbw0YBP+ZTIn6XfBlhlZAB0TAWJMbAqC5tq2WCKeoEu59nupaCS+VQ+L3l9f3F2aa2SX+oUW"
   },
@@ -21,7 +22,8 @@
    "check": "njablRaHD/99/T1r+qNGi+MbXm/jZhSnh0BNSF+D",
    "escrow": "KsC6Y1krXyhGiQY8OH4bHZHNWKKjS8yZZNqkvuoghP2CM7F3B3O0Wnv603YyZplCw3DkMXIU+dxy8RHO",
    "grants": {
-    "tp2": "r0ETFbP8ny3fQP6C+BjBzrkxt2PlMuEhlzTotmjGMpzvcAkUaZMuS5PrfGSXT+GjeaFQxQVAFncK7JUs"
+    "tp2": "r0ETFbP8ny3fQP6C+BjBzrkxt2PlMuEhlzTotmjGMpzvcAkUaZMuS5PrfGSXT+GjeaFQxQVAFncK7JUs",
+    "trabajopractico3": "22pvGe37VG4itTOTqreXcqAzDBQF5TIOQSBJ/uwcCDMQYe8+r14iTXVUCAXmLim5TNChXDegjv5369RE"
    }
   },
   "maya": {
@@ -31,7 +33,8 @@
    "check": "yRXdwMpL9uOQRe1hw7yV3jTRtsX9jszplpaYgz57",
    "escrow": "ZslRpEjku3MYD8rD61vbN56nXrX/fnomRYWzQmrq65FOLY6vDQzMdLsDrGJ/EBEtI5XfVdyIRlzS7uc1",
    "grants": {
-    "tp2": "lnTRGum23UnHpNTSDDQRkRmxGQ5EY+HlMWlhrW0iQyosI8NNAxPpflWooOjLV37GJHMabKkLtzVVq+Rb"
+    "tp2": "lnTRGum23UnHpNTSDDQRkRmxGQ5EY+HlMWlhrW0iQyosI8NNAxPpflWooOjLV37GJHMabKkLtzVVq+Rb",
+    "trabajopractico3": "Wn2C/t8qoDlwUOaM4m9F+N2mSueFPRHAhJJg2R3DJXux9iQHQ1G2Dh3BRO7JBCHbfpQGhxeFB6SPMCiI"
    }
   },
   "alejandro": {
@@ -41,7 +44,8 @@
    "check": "I3C2UhINK4e9tLVpB6jMUdlcADf4dCa/O8JUyUPj",
    "escrow": "RV97yTVW5ViSHbohmO6oEZs/6ej0QszTbW9dV7y7P/XeXq6xzvlfJLx/zW/EZIhT4/UWYQRHmvAPlyC8",
    "grants": {
-    "tp2": "OIuyTmOCUM3YtrvmDMomUvftijET7ANHst4HMEU7BNGKnVnVUzj/JyXwQ7TBoR9igvOxP8MCSW0V+NVo"
+    "tp2": "OIuyTmOCUM3YtrvmDMomUvftijET7ANHst4HMEU7BNGKnVnVUzj/JyXwQ7TBoR9igvOxP8MCSW0V+NVo",
+    "trabajopractico3": "UVjUKHkmXi2NXaAm4DM3BoCUJsd9DvNj/v/a7mtXlRFkXLKsalfeZ2tAw2o2Hj/U4vB4G28DwXlQiIqR"
    }
   }
  },
@@ -56,6 +60,12 @@
    "title": "Minor in data analytics",
    "desc": "",
    "file": "data/p/minorindataanalytics-nz9zdw7x.enc",
+   "kind": "html"
+  },
+  "trabajopractico3": {
+   "title": "Trabajo practico #3",
+   "desc": "",
+   "file": "data/p/trabajopractico3-jqr2wm58.enc",
    "kind": "html"
   }
  }
